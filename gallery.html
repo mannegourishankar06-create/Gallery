@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Image Gallery</title>
+  <link rel="stylesheet" href="gallery.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header class="header">
+      <h1 class="header__title">Image Gallery</h1>
+      <p class="header__subtitle">Explore our collection</p>
+    </header>
+
+    <!-- Filter Buttons -->
+    <div class="filter-section">
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="nature">Nature</button>
+        <button class="filter-btn" data-filter="architecture">Architecture</button>
+        <button class="filter-btn" data-filter="people">People</button>
+        <button class="filter-btn" data-filter="food">Food</button>
+      </div>
+    </div>
+
+    <!-- Gallery Grid -->
+    <gallery-container class="gallery">
+      <!-- Nature Images -->
+      <div class="gallery-item" data-category="nature">
+        <img class="gallery-image" src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=300&fit=crop" alt="Mountain landscape">
+        <div class="gallery-overlay">
+          <h3 class="gallery-title">Mountain Peak</h3>
+          <p class="gallery-category">Nature</p>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="nature">
+        <img class="gallery-image" src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=400&h=300&fit=crop" alt="Forest path">
+        <div class="gallery-overlay">
+          <h3 class="gallery-title">Forest Path</h3>
+          <p class="gallery-category">Nature</p>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="nature">
+        <img class="gallery-image" src="https://images.unsplash.com/photo-1505142468610-359e7d316be0?w=400&h=300&fit=crop" alt="Ocean waves">
+        <div class="gallery-overlay">
+          <h3 class="gallery-title">Ocean Waves</h3>
+          <p class="gallery-category">Nature</p>
+        </div>
+      </div>
+
+      <!-- Architecture Images -->
+      <div class="gallery-item" data-category="architecture">
+        <img class="gallery-image" src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=400&h=300&fit=crop" alt="Modern building">
+        <div class="gallery-overlay">
+          <h3 class="gallery-title">Modern Architecture</h3>
+          <p class="gallery-category">Architecture</p>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="architecture">
+        <img class="gallery-image" src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=400&h=300&fit=crop" alt="City skyline">
+        <div class="gallery-overlay">
+          <h3 class="gallery-title">City Skyline</h3>
+          <p class="gallery-category">Architecture</p>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="architecture">
+        <img class="gallery-image" src="https://images.unsplash.com/photo-1518408773385-c6f3f1b912ee?w=400&h=300&fit=crop" alt="Historic architecture">
+        <div class="gallery-overlay">
+          <h3 class="gallery-title">Historic Landmark</h3>
+          <p class="gallery-category">Architecture</p>
+        </div>
+      </div>
+
+      <!-- People Images -->
+      <div class="gallery-item" data-category="people">
+        <img class="gallery-image" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=300&fit=crop" alt="Portrait">
+        <div class="gallery-overlay">
+          <h3 class="gallery-title">Portrait</h3>
+          <p class="gallery-category">People</p>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="people">
+        <img class="gallery-image" src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=400&h=300&fit=crop" alt="Candid moment">
+        <div class="gallery-overlay">
+          <h3 class="gallery-title">Candid Moment</h3>
+          <p class="gallery-category">People</p>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="people">
+        <img class="gallery-image" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=300&fit=crop" alt="Group photo">
+        <div class="gallery-overlay">
+          <h3 class="gallery-title">Group Adventure</h3>
+          <p class="gallery-category">People</p>
+        </div>
+      </div>
+
+      <!-- Food Images -->
+      <div class="gallery-item" data-category="food">
+        <img class="gallery-image" src="https://images.unsplash.com/photo-1495521821757-a1efb6729352?w=400&h=300&fit=crop" alt="Delicious pizza">
+        <div class="gallery-overlay">
+          <h3 class="gallery-title">Italian Pizza</h3>
+          <p class="gallery-category">Food</p>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="food">
+        <img class="gallery-image" src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400&h=300&fit=crop" alt="Sushi platter">
+        <div class="gallery-overlay">
+          <h3 class="gallery-title">Sushi Platter</h3>
+          <p class="gallery-category">Food</p>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="food">
+        <img class="gallery-image" src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=400&h=300&fit=crop" alt="Chocolate dessert">
+        <div class="gallery-overlay">
+          <h3 class="gallery-title">Chocolate Dream</h3>
+          <p class="gallery-category">Food</p>
+        </div>
+      </div>
+    </gallery-container>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox-content">
+      <button class="lightbox-close" id="lightboxClose">&times;</button>
+      <button class="lightbox-prev" id="lightboxPrev">&#10094;</button>
+      <img class="lightbox-image" id="lightboxImage" src="" alt="Lightbox image">
+      <button class="lightbox-next" id="lightboxNext">&#10095;</button>
+      <div class="lightbox-info">
+        <h2 class="lightbox-title" id="lightboxTitle"></h2>
+        <p class="lightbox-counter" id="lightboxCounter"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="gallery.js"></script>
+</body>
+</html>
